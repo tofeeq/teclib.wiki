@@ -1,0 +1,1 @@
+A standard payment means your customers pay on the payment processor's website, for example if you want to integrate PayPal, then customers will pay on the paypal.com website. PayPal then sends the notification to you website once payment is done.
